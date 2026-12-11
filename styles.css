@@ -36,3 +36,35 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
 .scribble-top{font-family:Georgia,'Times New Roman',serif;font-size:30px;font-weight:400;letter-spacing:.2em;color:var(--accent)}
 @media(max-width:850px){.sakura-ornament{display:block;top:115px;width:78px;height:280px;opacity:.2}.sakura-left{left:-24px}.sakura-right{right:-24px}.scribble-top{right:4px;top:14px;font-size:25px}}
 @media(max-width:620px){.sakura-ornament{width:58px;height:220px;top:145px;opacity:.16}.sakura-left{left:-22px}.sakura-right{right:-22px}.scribble-top{right:7px;top:15px}}
+
+/* Keep the Sakura artwork visible in the page gutters, behind the content. */
+.sakura-ornament{
+  display:block;
+  position:fixed;
+  top:12vh;
+  width:clamp(125px,11vw,190px);
+  height:min(72vh,720px);
+  z-index:1;
+  opacity:.48;
+  overflow:visible;
+}
+.sakura-ornament img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+}
+.sakura-left{left:max(8px,calc((100vw - 1500px)/2));}
+.sakura-right{right:max(8px,calc((100vw - 1500px)/2));}
+.section-wrap,.site-header{position:relative;z-index:2;}
+@media(max-width:850px){
+  .sakura-ornament{top:105px;width:clamp(74px,15vw,112px);height:300px;opacity:.38;}
+  .sakura-left{left:-12px;}
+  .sakura-right{right:-12px;}
+}
+@media(max-width:620px){
+  .sakura-ornament{top:135px;width:66px;height:235px;opacity:.32;}
+  .sakura-left{left:-18px;}
+  .sakura-right{right:-18px;}
+}
