@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17171b">
+  <meta name="description" content="Keva1z — backend engineer building modular software, reliable APIs and thoughtful systems.">
+  <meta property="og:title" content="Keva1z — Backend Engineer">
+  <meta property="og:description" content="Building software with clear architecture and room to grow.">
+  <meta property="og:type" content="website">
+  <title>Keva1z — Backend Engineer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Keva1z home"><span class="brand-mark">K<span>.</span></span><span>Keva1z</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <button class="text-button language-toggle" type="button" aria-label="Switch language">RU <span>/</span> EN</button>
+      <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme"><span class="theme-glyph">☼</span></button>
+      <button class="icon-button menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="hero.eyebrow">Backend engineer · Python</span></p>
+        <h1 data-i18n="hero.title">I like building<br>things that <em>make sense.</em></h1>
+        <p class="hero-lead" data-i18n="hero.lead">Backend systems, modular architecture and products that stay understandable as they grow.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/Keva1z" target="_blank" rel="noreferrer"><span class="button-icon">⌘</span><span data-i18n="hero.github">GitHub profile</span><span class="arrow">↗</span></a>
+          <a class="button button-quiet" href="mailto:hello@keva1z.dev"><span data-i18n="hero.contact">Get in touch</span><span class="arrow">↗</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span data-i18n="hero.note">Usually thinking about architecture, edge cases, and why something is slow.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="photo-frame portrait-frame">
+          <img src="assets/portrait.webp" alt="Keva1z" class="portrait" onerror="this.closest('.photo-frame').classList.add('photo-missing')">
+          <div class="portrait-fallback"><span class="fallback-k">K<span>.</span></span><span data-i18n="photo.portrait">A little less stock-photo energy.</span></div>
+          <span class="frame-index">01 / ME</span>
+        </div>
+        <div class="scribble scribble-top" aria-hidden="true">backend<br>by nature <span>↘</span></div>
+        <div class="hero-stamp" aria-hidden="true"><span>PY</span><span>·</span><span>API</span><span>·</span><span>∞</span></div>
+      </div>
+      <div class="hero-bottomline"><span>BASED IN THE CODE</span><span>OPEN TO INTERESTING WORK</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="projects section-wrap" id="projects">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="section-number">01</span><span data-i18n="projects.eyebrow">Selected work</span></p><h2 data-i18n="projects.title">Built, broken,<br><em>understood.</em></h2></div>
+        <p class="section-intro" data-i18n="projects.intro">A few things I've spent real time thinking through. Different problems, same obsession with how things fit together.</p>
+      </div>
+
+      <article class="project-feature">
+        <div class="feature-top"><span class="project-kicker">FEATURED / 001</span><a href="https://github.com/Fear-Selfbot/FearClient" target="_blank" rel="noreferrer" class="external-link" aria-label="FearClient on GitHub">↗</a></div>
+        <div class="feature-content">
+          <div class="feature-copy">
+            <div class="project-title-row"><span class="project-symbol">⌘</span><h3>FearClient</h3></div>
+            <p class="project-subtitle" data-i18n="fear.subtitle">A modular Telegram client built around an extensible runtime.</p>
+            <p class="project-description" data-i18n="fear.description">Designed and developed as a solo project. A module lifecycle, SDK and package distribution flow built to make extending the client predictable rather than fragile.</p>
+            <div class="tag-list"><span>Python</span><span>Pyrogram</span><span>Runtime</span><span>FUR</span><span>Architecture</span></div>
+            <a class="text-link" href="https://github.com/Fear-Selfbot/FearClient" target="_blank" rel="noreferrer"><span data-i18n="projects.source">Explore repository</span> <b>↗</b></a>
+          </div>
+          <div class="feature-art" aria-label="FearClient module runtime architecture">
+            <div class="diagram-label" data-i18n="fear.diagram">A small look under the hood</div>
+            <div class="diagram-flow"><span>Client</span><i>→</i><span class="diagram-core">Module<br>runtime</span><i>→</i><span>FUR<br>registry</span></div>
+            <div class="diagram-flow second"><span>Validation</span><i>→</i><span>Staged install</span><i>→</i><span>Activation</span></div>
+            <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><code><span>from</span> fearclient <span>import</span> Client<br><br>client = Client()<br>client.modules.load_all()</code></div>
+            <span class="art-caption">MODULAR · EXTENSIBLE · EXPLICIT</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="project-card shift-card">
+          <div class="card-top"><span class="project-kicker">002 / INTERNAL PLATFORM</span><a href="https://github.com/Keva1z/Shift-Hub" target="_blank" rel="noreferrer" class="external-link" aria-label="Shift-Hub repository">↗</a></div>
+          <div class="card-heading"><span class="card-symbol">▦</span><h3>Shift-Hub</h3></div>
+          <p data-i18n="shift.description">An internal shift-management platform for a team. I focused on backend architecture and core business logic.</p>
+          <div class="tag-list"><span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div>
+          <div class="card-foot"><span data-i18n="shift.note">Frontend built with AI assistance; reviewed and refined by me.</span><span class="card-index">02</span></div>
+        </article>
+        <article class="project-card nefor-card">
+          <div class="card-top"><span class="project-kicker">003 / PRODUCT</span><a href="https://neforlove.ru/" target="_blank" rel="noreferrer" class="external-link" aria-label="NeforLove website">↗</a></div>
+          <div class="card-heading"><span class="card-symbol heart">♡</span><h3>NeforLove</h3></div>
+          <p data-i18n="nefor.description">A Telegram dating service. I built the original backend and much of the initial product implementation.</p>
+          <div class="tag-list"><span>Python</span><span>TypeScript</span><span>Aiogram</span><span>PostgreSQL</span></div>
+          <div class="card-foot"><span data-i18n="nefor.note">Later backend and Mini App development were handled by another developer.</span><span class="card-index">03</span></div>
+        </article>
+        <article class="project-card windows-card">
+          <div class="card-top"><span class="project-kicker">004 / COMMUNITY RESOURCE</span><a href="https://github.com/Keva1z/Windows-Configuration" target="_blank" rel="noreferrer" class="external-link" aria-label="Windows Configuration repository">↗</a></div>
+          <div class="card-heading"><span class="card-symbol windows-symbol">⊞</span><h3>Windows-Configuration</h3></div>
+          <p data-i18n="windows.description">A practical collection of Windows configuration tips, tweaks and setup recommendations.</p>
+          <div class="tag-list"><span>Windows</span><span>PowerShell</span><span>Guides</span></div>
+          <div class="card-foot"><span data-i18n="windows.note">A useful resource, not a giant software product. And that's fine.</span><span class="card-index">04</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-stack section-wrap" id="about">
+      <div class="about-block">
+        <p class="eyebrow"><span class="section-number">02</span><span data-i18n="about.eyebrow">A bit about me</span></p>
+        <h2 data-i18n="about.title">More interested<br>in <em>how it works.</em></h2>
+        <p data-i18n="about.text">I'm a backend developer who enjoys understanding systems from the inside: how data moves, where boundaries belong, what can fail, and how to keep complexity manageable. I care about clear architecture, practical reliability and code that another person can actually read.</p>
+        <div class="about-signoff"><span class="sign-line"></span><span data-i18n="about.signoff">Still learning. Still building.</span></div>
+      </div>
+      <div class="stack-block" id="stack">
+        <p class="eyebrow"><span class="section-number">03</span><span data-i18n="stack.eyebrow">Tools of the trade</span></p>
+        <h2 data-i18n="stack.title">The usual<br><em>suspects.</em></h2>
+        <div class="stack-groups">
+          <div class="stack-group"><span class="stack-label" data-i18n="stack.backend">BACKEND</span><div class="stack-items"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>Aiogram</span><span>TypeScript</span><span>Go · learning</span></div></div>
+          <div class="stack-group"><span class="stack-label" data-i18n="stack.data">DATA & INFRA</span><div class="stack-items"><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Linux</span><span>Nginx</span></div></div>
+          <div class="stack-group"><span class="stack-label" data-i18n="stack.practices">PRACTICES</span><div class="stack-items"><span data-i18n="stack.arch">System design</span><span data-i18n="stack.async">Async programming</span><span data-i18n="stack.api">API design</span><span data-i18n="stack.security">Security review</span><span data-i18n="stack.maintain">Maintainability</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cats-section section-wrap">
+      <div class="cats-copy"><p class="eyebrow"><span class="section-number">BONUS</span><span data-i18n="cats.eyebrow">Important team members</span></p><h2 data-i18n="cats.title">Code review<br>department.</h2><p data-i18n="cats.text">Two senior supervisors. Strong opinions, questionable availability, excellent nap scheduling.</p></div>
+      <div class="cat-card"><div class="cat-photo tess-photo"><img src="assets/tessa.webp" alt="Tessa, a tricolor cat" onerror="this.closest('.cat-photo').classList.add('photo-missing')"><span class="cat-fallback">T.</span></div><div class="cat-meta"><span class="cat-role" data-i18n="cats.tessa.role">QUALITY ASSURANCE</span><h3>Tessa</h3><span data-i18n="cats.tessa.desc">Finds bugs. Sometimes on purpose.</span></div><span class="cat-number">01</span></div>
+      <div class="cat-card"><div class="cat-photo tesla-photo"><img src="assets/tesla.webp" alt="Tesla, a black Maine Coon" onerror="this.closest('.cat-photo').classList.add('photo-missing')"><span class="cat-fallback">T.</span></div><div class="cat-meta"><span class="cat-role" data-i18n="cats.tesla.role">INFRASTRUCTURE</span><h3>Tesla</h3><span data-i18n="cats.tesla.desc">Monitors the server. Sleeps on the keyboard.</span></div><span class="cat-number">02</span></div>
+    </section>
+
+    <footer class="site-footer section-wrap" id="contact">
+      <div class="footer-main"><p class="eyebrow"><span class="section-number">04</span><span data-i18n="contact.eyebrow">Have something interesting?</span></p><h2 data-i18n="contact.title">Let's make it<br><em>work properly.</em></h2><a class="footer-email" href="mailto:hello@keva1z.dev">hello@keva1z.dev <span>↗</span></a></div>
+      <div class="footer-bottom"><a class="brand" href="#top"><span class="brand-mark">K<span>.</span></span><span>Keva1z</span></a><span data-i18n="footer.caption">Backend engineer · Building with intention.</span><div class="footer-links"><a href="https://github.com/Keva1z" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://t.me/Keva1z" target="_blank" rel="noreferrer">Telegram ↗</a></div><span class="copyright">© <span id="year"></span></span></div>
+    </footer>
+  </main>
+</body>
+</html>
