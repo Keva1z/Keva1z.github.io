@@ -40,7 +40,10 @@ function setLanguage(next){
     if(value) node.innerHTML=value;
   });
   languageButton.innerHTML=next==="ru"?"<b>RU</b> <span>/</span> EN":"RU <span>/</span> <b>EN</b>";
-  languageButton.setAttribute("aria-label",next==="ru"?"Switch language":"Сменить язык");
+  languageButton.setAttribute("aria-label",next==="ru"?"Сменить язык":"Switch language");
+  document.querySelector(".main-nav").setAttribute("aria-label",next==="ru"?"Основная навигация":"Main navigation");
+  themeButton.setAttribute("aria-label",next==="ru"?(html.dataset.theme==="dark"?"Включить светлую тему":"Включить тёмную тему"):(html.dataset.theme==="dark"?"Switch to light theme":"Switch to dark theme"));
+  menuButton.setAttribute("aria-label",next==="ru"?"Открыть меню":"Open navigation");
   document.title=next==="ru"?"Keva1z — Backend-разработчик":"Keva1z — Backend Developer";
   document.querySelector('meta[name="description"]').content=next==="ru"?"Keva1z — backend-разработчик. Python, архитектура и проекты.":"Keva1z — backend developer working with Python, APIs and software architecture.";
   document.querySelector('meta[property="og:title"]').content=document.title;
