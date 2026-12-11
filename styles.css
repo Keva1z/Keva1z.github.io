@@ -100,7 +100,7 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
   .site-header::before,.section-wrap::before{
     content:"";
     position:absolute;
-    inset:0;
+    inset:0 -18px;
     z-index:-1;
     pointer-events:none;
     border:1px solid rgba(220,232,220,.055);
@@ -112,6 +112,12 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
   .site-header::before{
     border-top:0;
     border-radius:0 0 10px 10px;
+  }
+  .section-wrap::before{
+    inset:16px -18px;
+  }
+  .hero::before{
+    inset:16px -18px 0;
   }
   html[data-theme=light] .site-header::before,
   html[data-theme=light] .section-wrap::before{
