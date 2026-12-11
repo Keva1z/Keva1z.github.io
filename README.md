@@ -5,8 +5,8 @@ A lightweight, fully static personal portfolio hosted on GitHub Pages.
 ## Stack
 
 - Semantic HTML
-- Modern CSS (responsive layout, light/dark themes, reduced-motion support)
-- Vanilla JavaScript (RU/EN switch, theme toggle, mobile navigation)
+- Modern CSS (responsive layout, dark theme by default with an optional light theme, reduced-motion support)
+- Vanilla JavaScript (RU/EN switch (Russian by default), theme toggle, mobile navigation)
 - GitHub Actions + GitHub Pages
 
 No framework, package manager, runtime or backend is required. The site is intentionally dependency-free.
@@ -27,7 +27,7 @@ Then visit http://localhost:8000.
 
 ## Personal photos
 
-The page is wired to these local image paths:
+The page uses these local image files:
 
 - `assets/portrait.webp` — portrait photo
 - `assets/tessa.webp` — Tessa (tricolor cat)
