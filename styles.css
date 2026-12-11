@@ -92,23 +92,30 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
   .sakura-background img{object-fit:cover;}
 }
 
-/* Subtle desktop glass layer across the full scrolling content area. */
+/* Separate subtle glass surfaces, aligned to the header and section widths. */
 @media(min-width:851px){
-  main{
-    position:relative;
+  .site-header,.section-wrap{
     isolation:isolate;
   }
-  main::before{
+  .site-header::before,.section-wrap::before{
     content:"";
-    position:fixed;
-    inset:82px 0 0;
+    position:absolute;
+    inset:0;
     z-index:-1;
     pointer-events:none;
-    background:rgba(20,21,23,.24);
-    -webkit-backdrop-filter:blur(5px) saturate(108%);
-    backdrop-filter:blur(5px) saturate(108%);
+    border:1px solid rgba(220,232,220,.055);
+    border-radius:12px;
+    background:rgba(20,21,23,.2);
+    -webkit-backdrop-filter:blur(6px) saturate(108%);
+    backdrop-filter:blur(6px) saturate(108%);
   }
-  html[data-theme=light] main::before{
+  .site-header::before{
+    border-top:0;
+    border-radius:0 0 10px 10px;
+  }
+  html[data-theme=light] .site-header::before,
+  html[data-theme=light] .section-wrap::before{
+    border-color:rgba(55,70,55,.07);
     background:rgba(245,247,241,.2);
   }
 }
