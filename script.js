@@ -73,7 +73,7 @@ themeButton.addEventListener("click",()=>{
   html.dataset.theme=next;
   themeButton.querySelector(".theme-glyph").textContent=next==="dark"?"☼":"☾";
   themeButton.setAttribute("aria-label",next==="dark"?"Switch to light theme":"Переключить на тёмную тему");
-  document.querySelector('meta[name="theme-color"]').content=next==="dark"?"#17171b":"#f1eef2";
+  document.querySelector('meta[name="theme-color"]').content=next==="dark"?"#17171b":"#f0f1ec";
 });
 menuButton.addEventListener("click",()=>{
   const opened=nav.classList.toggle("open");
