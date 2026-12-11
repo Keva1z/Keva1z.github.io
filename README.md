@@ -17,6 +17,10 @@ Open `index.html` in a browser, or start a tiny local server from the repository
 
 ```bash
 python -m http.server 8000
+
+# Or
+
+uv run -m http.server 8000
 ```
 
 Then visit http://localhost:8000.
