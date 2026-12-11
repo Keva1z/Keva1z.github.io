@@ -68,3 +68,28 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
   .sakura-left{left:-18px;}
   .sakura-right{right:-18px;}
 }
+
+
+/* Full-screen Sakura artwork layer */
+.sakura-background{
+  position:fixed;
+  inset:0;
+  z-index:0;
+  width:100%;
+  height:100vh;
+  pointer-events:none;
+  overflow:hidden;
+}
+.sakura-background img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+.page-noise{z-index:1;}
+.section-wrap,.site-header{position:relative;z-index:2;}
+@media(max-width:850px){
+  .sakura-background{display:block;}
+  .sakura-background img{object-fit:cover;}
+}
