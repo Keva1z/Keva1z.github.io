@@ -133,3 +133,9 @@ h1,h2,h3{ text-wrap:balance } p{ text-wrap:pretty } a,button{ -webkit-tap-highli
 @media(min-width:851px){
   .projects{padding-bottom:32px;}
 }
+
+
+/* A restrained text glow in the light theme. */
+html[data-theme=light] body{
+  text-shadow:0 0 .45px currentColor,0 0 7px rgba(64,91,67,.12);
+}
