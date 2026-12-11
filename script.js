@@ -7,7 +7,7 @@ ru: {
 "shift.description":"Внутренняя платформа модельного агентства для управления сменами, отчётами и рабочими процессами команды. Я спроектировал backend и самостоятельно разработал сайт агентства.","shift.note":"Frontend платформы собран с помощью Claude Code. Я проверял его и вносил правки.","shift.site":"Сайт модельного агентства",
 "nefor.description":"Telegram-сервис знакомств. На начальном этапе я разработал backend на Python, а затем перенёс его на TypeScript и занимался основной логикой продукта.","nefor.note":"Позднее другой разработчик переписал backend на Go и добавил Mini App.",
 "windows.description":"Мои заметки и рекомендации по настройке Windows: конфигурация системы, полезные утилиты и практические твики.","windows.note":"Небольшой справочник, который может пригодиться другим пользователям.",
-"about.eyebrow":"Обо мне","about.title":"Мне нравится<br><em>понимать детали.</em>","about.text":"Я backend-разработчик. Чаще всего пишу на Python, работаю с API, базами данных и асинхронным кодом. В проектах сам выбираю структуру приложения и стараюсь заранее разобраться, как отдельные части будут взаимодействовать. Сейчас изучаю Go и глубже разбираюсь в устройстве языков и операционных систем.","about.signoff":"Пишу, изучаю, иногда переписываю заново.",
+"about.eyebrow":"Обо мне","about.title":"Мне нравится<br><em>понимать детали.</em>","about.text":"Я backend-разработчик. Чаще всего пишу на Python, работаю с API, базами данных и асинхронным кодом. В проектах сам выбираю структуру приложения и стараюсь заранее разобраться, как отдельные части будут взаимодействовать. Сейчас изучаю Go и глубже разбираюсь в устройстве языков и операционных систем.","about.signoff":"Python · API · архитектура",
 "story.heading":"Как я пришёл в разработку",
 "story.11.title":"Первый интерес",
 "story.11.text":"В 11 лет узнал о программировании, выбрал Python и начал самостоятельно изучать язык, делая небольшие проекты.",
@@ -29,7 +29,7 @@ en: {
 "shift.description":"An internal platform for a model agency, covering shift management, reports and team workflows. I designed the backend architecture and built the agency website myself.","shift.note":"The platform frontend was built with Claude Code. I reviewed it and made adjustments.","shift.site":"Model agency website",
 "nefor.description":"A Telegram dating service. I built the original Python backend, later migrated it to TypeScript and worked on the core product logic.","nefor.note":"Another developer later rewrote the backend in Go and added the Mini App.",
 "windows.description":"My notes and recommendations for configuring Windows: system settings, useful utilities and practical tweaks.","windows.note":"A small reference that may be useful to other Windows users.",
-"about.eyebrow":"About","about.title":"I like to<br><em>understand details.</em>","about.text":"I'm a backend developer. Most of my work is in Python, with APIs, databases and asynchronous code. I make architectural decisions in my projects and think through how their parts should interact. I'm currently learning Go and exploring how programming languages and operating systems work under the hood.","about.signoff":"Building things, learning, rewriting when needed.",
+"about.eyebrow":"About","about.title":"I like to<br><em>understand details.</em>","about.text":"I'm a backend developer. Most of my work is in Python, with APIs, databases and asynchronous code. I make architectural decisions in my projects and think through how their parts should interact. I'm currently learning Go and exploring how programming languages and operating systems work under the hood.","about.signoff":"Python · APIs · architecture",
 "story.heading":"How I got into development",
 "story.11.title":"First interest",
 "story.11.text":"At 11, I discovered programming, chose Python and started learning it on my own by building small projects.",
@@ -73,7 +73,7 @@ themeButton.addEventListener("click",()=>{
   html.dataset.theme=next;
   themeButton.querySelector(".theme-glyph").textContent=next==="dark"?"☼":"☾";
   themeButton.setAttribute("aria-label",next==="dark"?"Switch to light theme":"Переключить на тёмную тему");
-  document.querySelector('meta[name="theme-color"]').content=next==="dark"?"#17171b":"#f0f1ec";
+  document.querySelector('meta[name="theme-color"]').content=next==="dark"?"#171a17":"#f0f1ec";
 });
 menuButton.addEventListener("click",()=>{
   const opened=nav.classList.toggle("open");
