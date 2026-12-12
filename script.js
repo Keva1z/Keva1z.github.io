@@ -173,8 +173,11 @@ function setLanguage(next){
   document.querySelector(".main-nav").setAttribute("aria-label",next==="ru"?"Основная навигация":"Main navigation");
   themeButton.setAttribute("aria-label",next==="ru"?(html.dataset.theme==="dark"?"Включить светлую тему":"Включить тёмную тему"):(html.dataset.theme==="dark"?"Switch to light theme":"Switch to dark theme"));
   menuButton.setAttribute("aria-label",next==="ru"?"Открыть меню":"Open navigation");
-  document.title=next==="ru"?"Keva1z — Backend-разработчик":"Keva1z — Backend Developer";
-  document.querySelector('meta[name="description"]').content=next==="ru"?"Keva1z — backend-разработчик. Python, архитектура и проекты.":"Keva1z — backend developer working with Python, APIs and software architecture.";
+  document.title = next === "ru" ? "Keva1z Dev" : "Keva1z Dev";
+  document.querySelector('meta[name="description"]').content =
+    next === "ru"
+      ? "Keva1z. Developing backend. Learning archetecture & AI."
+      : "Keva1z. Developing backend. Learning archetecture & AI.";
   document.querySelector('meta[property="og:title"]').content=document.title;
   document.querySelector('meta[property="og:description"]').content=translations[next]["hero.lead"].replace(/<[^>]*>/g,"");
 }
