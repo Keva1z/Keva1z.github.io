@@ -98,7 +98,7 @@ const translations = {
     "fear.subtitle": "A modular Telegram client built on Kurigram.",
     "fear.description":
       "The core FearClient development is complete. I'm now developing modules for FUR and considering further improvements to the system module.",
-    "fear.diagram": "REAL MODULE / TRANSLATION",
+    "fear.diagram": "REAL MODULE / SYSTEM",
     "shift.description":
       "An internal platform for a model agency, covering shift management, reports and team workflows. I designed the backend architecture and built the agency website myself.",
     "shift.note":
