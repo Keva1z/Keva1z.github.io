@@ -10,7 +10,7 @@ const translations = {
       "В основном занимаюсь backend-разработкой. Люблю проектировать системы, разбирать чужой код и доводить собственные идеи до рабочего состояния.",
     "hero.github": "Мой GitHub",
     "hero.contact": "Написать мне",
-    "hero.note": "Сейчас больше всего времени уделяю FearClient и изучению Go.",
+    "hero.note": "Сейчас изучаю Rust и low-level программирование.",
     "photo.portrait": "Это я. Без фотографии из фотостока.",
     "projects.eyebrow": "Мои проекты",
     "projects.title": "То, над чем<br><em>я работал.</em>",
@@ -19,7 +19,7 @@ const translations = {
     "projects.source": "Исходный код",
     "fear.subtitle": "Модульный Telegram-клиент на базе Kurigram.",
     "fear.description":
-      "Разрабатываю проект самостоятельно: продумываю архитектуру, пишу основную часть кода и поддерживаю систему модулей. Сейчас работаю над runtime, SDK и установкой модулей.",
+      "Основная разработка FearClient завершена. Сейчас занимаюсь разработкой модулей для FUR и продумываю дальнейшие улучшения системного модуля.",
     "fear.diagram": "РЕАЛЬНЫЙ МОДУЛЬ / TRANSLATION",
     "shift.description":
       "Внутренняя платформа модельного агентства для управления сменами, отчётами и рабочими процессами команды. Я спроектировал backend и самостоятельно разработал сайт агентства.",
@@ -37,7 +37,7 @@ const translations = {
     "about.eyebrow": "Обо мне",
     "about.title": "Мне нравится<br><em>понимать детали.</em>",
     "about.text":
-      "Я backend-разработчик. Чаще всего пишу на Python, работаю с API, базами данных и асинхронным кодом. В проектах сам выбираю структуру приложения и стараюсь заранее разобраться, как отдельные части будут взаимодействовать. Сейчас изучаю Go и глубже разбираюсь в устройстве языков и операционных систем.",
+      "Я backend-разработчик. Чаще всего пишу на Python, работаю с API, базами данных и асинхронным кодом. В проектах сам выбираю структуру приложения и стараюсь заранее разобраться, как отдельные части будут взаимодействовать. Сейчас изучаю Rust и low-level программирование, чтобы лучше понимать, что происходит под уровнем привычных абстракций.",
     "about.signoff": "Python · API · архитектура",
     "story.heading": "Как я пришёл в разработку",
     "story.11.title": "Первый интерес",
@@ -88,7 +88,7 @@ const translations = {
     "hero.github": "GitHub profile",
     "hero.contact": "Get in touch",
     "hero.note":
-      "Currently spending most of my time on FearClient and learning Go.",
+      "Currently focused on learning Rust and low-level programming.",
     "photo.portrait": "Me. No stock photography here.",
     "projects.eyebrow": "Projects",
     "projects.title": "Things I've<br><em>worked on.</em>",
@@ -97,7 +97,7 @@ const translations = {
     "projects.source": "Source code",
     "fear.subtitle": "A modular Telegram client built on Kurigram.",
     "fear.description":
-      "I work on the project independently: design its architecture, write most of the code and maintain the module system. Current work includes the runtime, SDK and module installation.",
+      "The core FearClient development is complete. I'm now developing modules for FUR and considering further improvements to the system module.",
     "fear.diagram": "REAL MODULE / TRANSLATION",
     "shift.description":
       "An internal platform for a model agency, covering shift management, reports and team workflows. I designed the backend architecture and built the agency website myself.",
@@ -115,7 +115,7 @@ const translations = {
     "about.eyebrow": "About",
     "about.title": "I like to<br><em>understand details.</em>",
     "about.text":
-      "I'm a backend developer. Most of my work is in Python, with APIs, databases and asynchronous code. I make architectural decisions in my projects and think through how their parts should interact. I'm currently learning Go and exploring how programming languages and operating systems work under the hood.",
+      "I'm a backend developer. Most of my work is in Python, with APIs, databases and asynchronous code. I make architectural decisions in my projects and think through how their parts should interact. I'm currently learning Rust and low-level programming to better understand what happens beneath familiar abstractions.",
     "about.signoff": "Python · APIs · architecture",
     "story.heading": "How I got into development",
     "story.11.title": "First interest",
