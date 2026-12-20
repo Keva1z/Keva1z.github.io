@@ -77,39 +77,22 @@
           </div>
           <div class="feature-art module-example" aria-label="Real FearClient System module">
             <div class="diagram-label" data-i18n="fear.diagram">REAL MODULE / SYSTEM</div>
-            <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><pre><code>from fearModule.client import FearClient
-from fearModule.module import Module
-
-from .handlers import fur, help, monitoring, reload, widget
+            <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><pre><code>from fearModule import FearClient, Module
+from .handlers import help, reload, monitoring, fur
 from .monitoring import SystemMonitor
 
 
 class System(Module):
-    name: str = "System"
-    version: str = "1.0.0"
-    author: str = "Keva1z"
-
-    def __init__(self, client: FearClient) -> None:
-        super().__init__(client)
+    name = "System"
+    version = "1.0.0"
+    author = "Keva1z"
 
     def on_load(self) -> None:
         monitoring.set_monitor(SystemMonitor(self.client))
-
-        self.add_commands(
-            [
-                help.command,
-                help.bot_command,
-                reload.command,
-                monitoring.command,
-                widget.bot_command,
-                fur.list.command,
-                *fur.commands,
-                *fur.bot_commands,
-            ]
-        )
+        self.add_commands([help.command, reload.command, monitoring.command, *fur.commands])
 
     def on_unload(self) -> None:
-        monitoring.set_monitor(None)</code></pre></div>
+        monitoring.set_monitor(None)</code></pre>></div>
             <span class="art-caption">FEARCLIENT · MODULE API · PYTHON</span>
           </div>
         </div>
