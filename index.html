@@ -54,7 +54,7 @@
           <span class="frame-index">01 / ME</span>
         </div>
         <div class="scribble scribble-top" aria-hidden="true">XIII</div>
-        <div class="hero-stamp" aria-hidden="true"><span>PYTHON</span><span>·</span><span>API</span><span>·</span><span>GO</span></div>
+        <div class="hero-stamp" aria-hidden="true"><span>PYTHON</span><span>·</span><span>API</span><span>·</span><span>RUST</span></div>
       </div>
       <div class="hero-bottomline"><span>PYTHON / BACKEND</span><span>SYSTEM DESIGN / API</span><span>INDEPENDENT PROJECTS</span></div>
     </section>
@@ -77,24 +77,39 @@
           </div>
           <div class="feature-art module-example" aria-label="Real FearClient Translation module">
             <div class="diagram-label" data-i18n="fear.diagram">REAL MODULE / TRANSLATION</div>
-            <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><pre><code>from fearModule import FearClient, Module
+            <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div><pre><code>from fearModule.client import FearClient
+from fearModule.module import Module
 
-from handlers import translate
+from .handlers import fur, help, monitoring, reload, widget
+from .monitoring import SystemMonitor
 
 
-class Translation(Module):
-    name: str = "Translation"
-    version: str = "1.0.1"
+class System(Module):
+    name: str = "System"
+    version: str = "1.0.0"
     author: str = "Keva1z"
 
     def __init__(self, client: FearClient) -> None:
         super().__init__(client)
 
     def on_load(self) -> None:
-        self.add_commands([translate.command, translate.command_at])
+        monitoring.set_monitor(SystemMonitor(self.client))
+
+        self.add_commands(
+            [
+                help.command,
+                help.bot_command,
+                reload.command,
+                monitoring.command,
+                widget.bot_command,
+                fur.list.command,
+                *fur.commands,
+                *fur.bot_commands,
+            ]
+        )
 
     def on_unload(self) -> None:
-        pass</code></pre></div>
+        monitoring.set_monitor(None)</code></pre></div>
             <span class="art-caption">FEARCLIENT · MODULE API · PYTHON</span>
           </div>
         </div>
@@ -146,7 +161,7 @@ class Translation(Module):
         <p class="eyebrow"><span class="section-number">03</span><span data-i18n="stack.eyebrow">Technical profile</span></p>
         <h2 data-i18n="stack.title">Technical<br><em>stack.</em></h2>
         <div class="stack-groups">
-          <div class="stack-group"><span class="stack-label" data-i18n="stack.backend">BACKEND</span><div class="stack-items"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>Aiogram</span><span>TypeScript</span><span>Go · learning</span></div></div>
+          <div class="stack-group"><span class="stack-label" data-i18n="stack.backend">BACKEND</span><div class="stack-items"><span>Python</span><span>FastAPI</span><span>SQLAlchemy</span><span>Aiogram</span><span>TypeScript</span></div></div>
           <div class="stack-group"><span class="stack-label" data-i18n="stack.data">DATA & INFRA</span><div class="stack-items"><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Linux</span><span>Nginx</span></div></div>
           <div class="stack-group"><span class="stack-label" data-i18n="stack.practices">PRACTICES</span><div class="stack-items"><span data-i18n="stack.arch">System design</span><span data-i18n="stack.async">Async programming</span><span data-i18n="stack.api">API design</span><span data-i18n="stack.security">Security review</span><span data-i18n="stack.maintain">Maintainability</span></div></div>
           <div class="stack-group"><span class="stack-label" data-i18n="stack.ai">AI & TOOLING</span><div class="stack-items"><span>Claude Code</span><span>ChatGPT (Codex)</span><span>OpenCode</span><span>Skills &amp; Prompting</span><span>MCP</span></div></div>
